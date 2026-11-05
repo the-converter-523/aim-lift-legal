@@ -1,5 +1,9 @@
 # AIM Lift — Changelog
 
+## 1.6.1+36 — Nov 5, 2026
+
+- Removed an irrelevant row in Settings
+
 ## 1.6.0+33 — Sep 26, 2026
 
 - New app icon
