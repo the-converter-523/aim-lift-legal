@@ -1,10 +1,10 @@
 # Privacy Policy for AIM Lift
 
-**Last updated:** September 22, 2026
+**Last updated:** November 20, 2026
 
 AIM Lift ("the App") is developed and operated by an independent individual developer ("we," "us," "our"), not a company. This policy explains what information the App collects, how it's used, and your choices.
 
-Using AIM Lift without an account holds all workout data that you enter strictly on-device only, with zero cloud functionality — you have full unrestricted use of every app feature without ever creating an account, and nothing about your use of the App, including diagnostic data, is collected or leaves your device unless and until you complete the account creation process. Creating an account is 100% voluntary. Once an account is created, all of your current and future workout data is synced to the cloud automatically. Crash reports and usage analytics are collected as well. These help us fix any crashes that you might experience as well as monitor the general usage of app features. From this point of account creation, you can stop all data collection by signing out or by deleting your account in the App (see "Your Choices and Rights" below). Signing out stops further collection but does not delete data already collected; deleting your account does.
+Using AIM Lift without an account holds all workout data that you enter strictly on-device only, with zero cloud functionality — you have full unrestricted use of every app feature without ever creating an account, and nothing about your use of the App, including diagnostic data, is collected or leaves your device unless and until you complete the account creation process (the one exception is the Android age check described under "Children's Privacy," which also never leaves your device). Creating an account is 100% voluntary. Once an account is created, all of your current and future workout data is synced to the cloud automatically. Crash reports and usage analytics are collected as well. These help us fix any crashes that you might experience as well as monitor the general usage of app features. From this point of account creation, you can stop all data collection by signing out or by deleting your account in the App (see "Your Choices and Rights" below). Signing out stops further collection but does not delete data already collected; deleting your account does.
 
 ## Information We Collect
 
@@ -16,7 +16,7 @@ Using AIM Lift without an account holds all workout data that you enter strictly
 
 **App version.** If you have an account, the App stores its version number and build number with your account information, so we can see which version you are using when we help with support requests. This is deleted when your account is deleted.
 
-**We do not collect:** your location, contacts, camera/microphone access, or any data beyond what's described above.
+**We do not collect:** your location, contacts, camera/microphone access, or any data beyond what's described in this policy.
 
 ## How We Use Your Information
 
@@ -31,6 +31,8 @@ We do not sell your data. We do not use your data for advertising. We do not sha
 The App uses **Google Firebase** for authentication and data storage. Firebase's own privacy practices are described at [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy).
 
 The App uses Firebase Analytics to help us understand how the App is used (such as which screens are visited and which features are used) and Firebase Crashlytics to detect and diagnose crashes. Crash reports are tied to an internal identifier for your installation so we can look into and fix issues affecting specific users, but never include your name, email, or workout details.
+
+On Android devices, the App also uses Google Play's age signals service for the age check described under "Children's Privacy."
 
 ## Links to Other Sites
 
@@ -88,7 +90,11 @@ We use industry-standard security practices (including Firebase's built-in secur
 
 ## Children's Privacy
 
-The App is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you have any knowledge or suspicion that a child under the age of 13 has entered personal information into AIM Lift, please [contact us](mailto:app-support@aimdevlabs.com) for assistance in deleting the information.
+The App is not directed at children under 13, and we do not knowingly collect personal information from children under 13.
+
+**Age check (Android only).** On Android devices, the App asks Google Play for the age range of the person using the device at two points: (1) the first time the App is opened after it is installed and (2) just before an account is created or signed in to. Google Play only answers where the law requires it to; everywhere else, the App receives nothing. We use the answer for one purpose only: deciding whether an account can be created or signed in to. If Google Play tells the App that the user is under 13, the App will not create or sign in to an account. The App can, however, still be used on the device without an account. The age range is never sent to us, never synced to the cloud, never shared with anyone, and never used for analytics or advertising. It stays on the device only long enough for the App to decide whether an account can be created or signed in to, at which point it is discarded. The App relies on the answer Google Play provides and does not determine age any other way. If Google Play gives no answer, the App works normally; if its answer is slow, you may be asked to try again.
+
+If you have any knowledge or suspicion that a child under the age of 13 has entered personal information into AIM Lift, please [contact us](mailto:app-support@aimdevlabs.com) for assistance in deleting the information.
 
 ## Health & Fitness Disclaimer
 
