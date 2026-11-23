@@ -1,5 +1,25 @@
 # AIM Lift — Changelog
 
+## 1.7.0+38 — Nov 23, 2026
+
+- Fixed: editing a past workout no longer wipes personal records it had genuinely earned
+- Fixed: bodyweight exercises now earn personal records when you beat your reps
+- The navigation tabs have been reordered, with History and Analytics now side by side
+- The Lift tab now shows your day: it glows when a workout is waiting, celebrates when you finish, and tracks your sets while you train
+- An active workout's progress is now a filling circle that tops off on your last set
+- New exercise: Hip Adductor
+- Failure sets are easier to read on dark themes
+- New sets ease into place instead of appearing
+- On rest days, the Lift tab shows a moon
+- New: rest timers. Turn them on in Settings and a countdown starts when you log a set, with your own length for any exercise
+- New: a Timers & Alerts page. Keep your workout on your lock screen with its clock and your rest countdown (pause, +15s, and skip right there), get an alert when a rest ends, and a daily reminder of today's lift
+- Reminders and rest alerts now arrive on time on phones that freeze idle apps, like Samsung's, once you allow Alarms & reminders for AIM Lift
+- A "Ready for next set" sign appears when a rest runs out
+- Profile is now a tab of its own
+- Smoother navigation: a cleaner nav bar and quicker transitions between screens
+- Updated Privacy Policy: on Android, the app now checks age with Google Play before an account is created
+- New: Backup & Restore (Profile & Settings) saves your training to a file you keep and restores it later on a signed-out phone
+
 ## 1.6.1+36 — Nov 5, 2026
 
 - Removed an irrelevant row in Settings
