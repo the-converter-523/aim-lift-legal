@@ -1,5 +1,18 @@
 # AIM Lift — Changelog
 
+## 2.0.0+39 — Dec 25, 2026
+
+- Every built-in exercise now has an animation showing how it's done
+- 28 new exercises
+- Exercise descriptions rewritten
+- Search finds exercises by common nicknames
+- Exercises is back in the bottom bar, with Analytics inside
+- Swipe or tap arrows to flip through exercises
+- Exercises can have a second body part
+- Forgot to end a workout? Fix its end time in History
+- Fixed an issue related to failed Google sign-ins
+- The back button now asks before discarding workout edits
+
 ## 1.7.0+38 — Nov 23, 2026
 
 - Fixed: editing a past workout no longer wipes personal records it had genuinely earned
