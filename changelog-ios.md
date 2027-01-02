@@ -1,5 +1,13 @@
 # AIM Lift for iPhone: Changelog
 
+## 2.0.0 (TestFlight), January 1, 2027
+
+- Search your workout history, filter it by date, and see how many workouts you have logged
+- The rest buttons on the Lock Screen now respond faster, and ask for Face ID or your passcode first
+- Updated Privacy Policy: Google may estimate your general location from your internet address
+- Fixed an issue where the "Rest over" alert could disappear too soon
+- Other small fixes and improvements
+
 ## 2.0.0 (TestFlight), December 28, 2026
 
 - Follow your workout from the Lock Screen and Dynamic Island, with a running clock and your rest countdown (turn on Active Workout in Timers & Alerts, needs iOS 16.2 or later)
