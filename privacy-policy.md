@@ -1,6 +1,6 @@
 # Privacy Policy for AIM Lift
 
-**Last updated:** December 27, 2026
+**Last updated:** January 1, 2027
 
 AIM Lift ("the App") is developed and operated by an independent individual developer ("we," "us," "our"), not a company. This policy explains what information the App collects, how it's used, and your choices.
 
@@ -16,7 +16,7 @@ Using AIM Lift without an account holds all workout data that you enter strictly
 
 **App version and phone type.** If you have an account, the App stores its version number, its build number, and which types of phone have been used with it (iPhone, Android, or both) along with your account information, so we can see which version you are using when we help with support requests. This is deleted when your account is deleted.
 
-**We do not collect:** your location, contacts, camera/microphone access, or any data beyond what's described in this policy.
+**We do not collect:** your precise location, contacts, camera/microphone access, or any data beyond what's described in this policy.
 
 ## How We Use Your Information
 
@@ -30,7 +30,7 @@ We do not sell your data. We do not use your data for advertising. We do not sha
 
 The App uses **Google Firebase** for authentication and data storage. Firebase's own privacy practices are described at [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy).
 
-The App uses Firebase Analytics to help us understand how the App is used (such as which screens are visited and which features are used) and Firebase Crashlytics to detect and diagnose crashes. Crash reports are tied to an internal identifier for your installation so we can look into and fix issues affecting specific users, but never include your name, email, or workout details.
+The App uses Firebase Analytics to help us understand how the App is used (such as which screens are visited and which features are used) and Firebase Crashlytics to detect and diagnose crashes. Crash reports are tied to an internal identifier for your installation so we can look into and fix issues affecting specific users, but never include your name, email, or workout details. Google may estimate your general location from your internet address as part of Firebase Analytics and Google sign-in.
 
 On Android devices, the App also uses Google Play's age signals service for the age check described under "Children's Privacy." On iPhone, the App uses Apple's Declared Age Range service for the same check.
 
